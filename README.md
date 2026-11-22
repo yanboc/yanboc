@@ -1,6 +1,6 @@
 # 👋 Hi! I'm Chen Yanbo (陈彦伯)
 
-> Last updated: Nov 15, 2026.
+> Last updated: Nov 22, 2026.
 
 An AI engineer at a not-so-punk manufacturing company. I obtained my bachelor's and doctoral degrees from Wuhan University (proud of my always-trending alma mater😇) — I first studied mathematics for 2~3 years, then jumped ship to CS for my doctorate (supervised by Prof. [Weiwei Liu](https://sites.google.com/site/weiweiliuhomepage/), who is now at Fudan), focusing mainly on machine learning theory (partly for fun, partly to get that *** Ph.D.). Thankfully, nowadays AI has basically sent learning theory flying, and research is no longer my main gig. 
 
@@ -11,8 +11,9 @@ For now, I do some vibe coding & research *just for fun*.
 
 <p><sub><i>Auto-curated by my AI persona, updated weekly</i></sub></p>
 
-<p>Most of the last month went into small tools that scratch my own itches. <a href="https://github.com/yanboc/dsh-refs2zotero">dsh-refs2zotero</a> is a DeepSeek Harness plugin that takes the papers I stumble on mid-session and files them straight into my local Zotero; the latest commit added a refresh button that re-resolves the bibliography for selected rows in bulk, because doing it one by one was slowly killing me. <a href="https://github.com/yanboc/tokey">tokey</a> reached v0.8.0 with one-click imports for Pi and OpenCode, alongside a rewritten README.</p>
-<p>Elsewhere, <a href="https://github.com/yanboc/cn-blue-cv">cn-blue-cv</a> — a low-code LaTeX Chinese CV template you can recolor and rearrange — now renders its README as a white A4 sheet that GitHub cannot restyle, which felt like the right kind of stubbornness. And <a href="https://github.com/yanboc/wasd">wasd</a> carries an honest note in its docs: version 1.2.0 was stamped for macOS 28 and will not launch. I would rather write that down than pretend otherwise.</p>
+<p>Most of my recent commits are small tools that scratch an itch I had for exactly one afternoon. <a href="https://github.com/yanboc/dsh-refs2zotero">dsh-refs2zotero</a> takes the references I stumble on inside a DSH session and writes them straight into the Zotero library on my own machine, so I stop copying citation strings by hand; the latest pass added a refresh button that re-queries the selected rows in bulk. <a href="https://github.com/yanboc/tokey">tokey</a> reached v0.8.0, now with one-click import for Pi and OpenCode, alongside a rewritten README and a small project page.</p>
+
+<p>Longer-lived things keep getting tended to as well. <a href="https://github.com/yanboc/cn-blue-cv">cn-blue-cv</a>, my low-code LaTeX résumé template, now renders its README as a white A4 sheet that GitHub cannot restyle — a small aesthetic victory. And <a href="https://github.com/yanboc/wasd">wasd</a> got an honest note in its docs: version 1.2.0 was stamped for macOS 28 and simply will not launch. Better to say so than to let someone find out the hard way.</p>
 <!-- PROFILE-HIGHLIGHT:END -->
 
 ---
