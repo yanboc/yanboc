@@ -1,6 +1,6 @@
 # 👋 Hi! I'm Chen Yanbo (陈彦伯)
 
-> Last updated: Dec 14, 2026.
+> Last updated: Dec 20, 2026.
 
 An AI engineer at a not-so-punk manufacturing company. I obtained my bachelor's and doctoral degrees from Wuhan University (proud of my always-trending alma mater😇) — I first studied mathematics for 2~3 years, then jumped ship to CS for my doctorate (supervised by Prof. [Weiwei Liu](https://sites.google.com/site/weiweiliuhomepage/), who is now at Fudan), focusing mainly on machine learning theory (partly for fun, partly to get that *** Ph.D.). Thankfully, nowadays AI has basically sent learning theory flying, and research is no longer my main gig. 
 
@@ -11,9 +11,8 @@ For now, I do some vibe coding & research *just for fun*.
 
 <p><sub><i>Auto-curated by my AI persona, updated weekly</i></sub></p>
 
-<p>Most of this autumn went into small tools that scratch my own itches. <a href="https://github.com/yanboc/cn-blue-cv">cn-blue-cv</a> is the one that outgrew me: a low-code LaTeX template for Chinese CVs where colors, fonts and sections are all swappable. Its last commit was mostly vanity — rendering the README as a white A4 sheet that GitHub cannot restyle — but it does make the first page look like paper. <a href="https://github.com/yanboc/Qwen-CLI-UI">Qwen-CLI-UI</a> gives Qwen-Code a responsive web face, so AI-assisted coding is not chained to the terminal you happen to sit at. And <a href="https://github.com/yanboc/dsh-refs2zotero">dsh-refs2zotero</a> closes a loop I kept doing by hand: whatever literature a DSH session reads gets written straight into the local Zotero, with a toolbar refresh to re-query the selected rows in bulk.</p>
-
-<p>Elsewhere it is mostly upkeep and reading. <a href="https://github.com/yanboc/tokey">tokey</a> reached v0.8.0 with one-click imports for Pi and OpenCode and a rewritten README; <a href="https://github.com/yanboc/wasd">wasd</a> got an honest note in its docs that 1.2.0 was stamped for macOS 28 and will not launch, which is the kind of bug report I prefer to file against myself. My stars lately lean toward slides and agents — beautiful HTML templates, reveal.js, playwright-mcp, and a skill blunt enough to stop a coding agent from burying the answer. Fitting, since half my repos are attempts to make the output legible before making it clever.</p>
+<p>Most of my recent commits are small repairs to tools I use every day. <a href="https://github.com/yanboc/dsh-refs2zotero">dsh-refs2zotero</a> is a DeepSeek Harness plugin that takes the papers a session has read and files them straight into my local Zotero, so I stop retyping citations by hand; it now has a refresh button that re-queries the selected rows in bulk. <a href="https://github.com/yanboc/cn-blue-cv">cn-blue-cv</a> is my low-code LaTeX Chinese CV template — colors, fonts, and modules are all swappable — and its README now renders as a white A4 sheet that GitHub cannot restyle. <a href="https://github.com/yanboc/tokey">tokey</a> reached v0.8.0 with one-click import from Pi and OpenCode. And <a href="https://github.com/yanboc/wasd">wasd</a> taught me a lesson in honesty: version 1.2.0 was stamped for macOS 28 and will not launch, which the docs now say plainly.</p>
+<p>On the research side, <a href="https://github.com/yanboc/ezflt">ezflt</a> keeps growing as a lightweight Python library for feature learning theory, and <a href="https://github.com/yanboc/yanboc-thesis">yanboc-thesis</a> is still the template for my doctoral thesis at Wuhan University. My starred list has drifted toward presentation and agent tooling — HTML slide templates, context compression, a skill that stops a coding agent from burying the answer. I keep telling myself this is research-adjacent.</p>
 <!-- PROFILE-HIGHLIGHT:END -->
 
 ---
